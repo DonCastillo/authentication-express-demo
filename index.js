@@ -44,6 +44,8 @@ app.use("/friends", function auth(req, res, next) {
     // Check if user is logged in and has valid access token
     if (req.session.authorization) {
         let token = req.session.authorization['accessToken'];
+        console.log("Token in the /friends endpoint");
+        console.log(token);
 
         // Verify JWT token
         jwt.verify(token, "access", (err, user) => {
@@ -61,6 +63,7 @@ app.use("/friends", function auth(req, res, next) {
 
 // Login endpoint
 app.post("/login", (req, res) => {
+    console.log("Calling the login....")
     const username = req.body.username;
     const password = req.body.password;
 
@@ -76,10 +79,16 @@ app.post("/login", (req, res) => {
             data: password
         }, 'access', { expiresIn: 60 * 60 });
 
+        console.log("Token in the /login endpoint")
+        console.log(accessToken);
+
         // Store access token and username in session
         req.session.authorization = {
             accessToken, username
         }
+
+        console.log("req.session: ", req.session);
+
         return res.status(200).send("User successfully logged in");
     } else {
         return res.status(208).json({ message: "Invalid Login. Check username and password" });
