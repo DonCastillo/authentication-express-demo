@@ -1,0 +1,272 @@
+{
+  "info": {
+    "_postman_id": "7e7b5d9b-f66b-465e-b73d-19e303b969c8",
+    "name": "Friends",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "6615468",
+    "_collection_link": "https://go.postman.co/collection/6615468-7e7b5d9b-f66b-465e-b73d-19e303b969c8?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Get all friends",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://donqcastillo-5000.theianext-1-labs-prod-misc-tools-us-east-0.proxy.cognitiveclass.ai/friends",
+          "protocol": "https",
+          "host": [
+            "donqcastillo-5000",
+            "theianext-1-labs-prod-misc-tools-us-east-0",
+            "proxy",
+            "cognitiveclass",
+            "ai"
+          ],
+          "path": [
+            "friends"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get friend by email (correct)",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://donqcastillo-5000.theianext-1-labs-prod-misc-tools-us-east-0.proxy.cognitiveclass.ai/friends/johnsmith@gamil.com",
+          "protocol": "https",
+          "host": [
+            "donqcastillo-5000",
+            "theianext-1-labs-prod-misc-tools-us-east-0",
+            "proxy",
+            "cognitiveclass",
+            "ai"
+          ],
+          "path": [
+            "friends",
+            "johnsmith@gamil.com"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get friend by email (incorrect)",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://donqcastillo-5000.theianext-1-labs-prod-misc-tools-us-east-0.proxy.cognitiveclass.ai/friends/don.qcastillo@yahoo.com",
+          "protocol": "https",
+          "host": [
+            "donqcastillo-5000",
+            "theianext-1-labs-prod-misc-tools-us-east-0",
+            "proxy",
+            "cognitiveclass",
+            "ai"
+          ],
+          "path": [
+            "friends",
+            "don.qcastillo@yahoo.com"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Create a friend",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"firstName\": \"Don\",\n    \"lastName\": \"Castillo\",\n    \"DOB\": \"06-10-1993\",\n    \"email\": \"don.qcastillo@yahoo.com\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://donqcastillo-5000.theianext-1-labs-prod-misc-tools-us-east-0.proxy.cognitiveclass.ai/friends",
+          "protocol": "https",
+          "host": [
+            "donqcastillo-5000",
+            "theianext-1-labs-prod-misc-tools-us-east-0",
+            "proxy",
+            "cognitiveclass",
+            "ai"
+          ],
+          "path": [
+            "friends"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Update a friend",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"firstName\": \"Dhon\",\n    \"lastName\": \"Castillos\",\n    \"DOB\": \"06-10-1995\",\n    \"email\": \"don.qcastillo@yahoo.com\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://donqcastillo-5000.theianext-1-labs-prod-misc-tools-us-east-0.proxy.cognitiveclass.ai/friends/don.qcastillo@yahoo.com",
+          "protocol": "https",
+          "host": [
+            "donqcastillo-5000",
+            "theianext-1-labs-prod-misc-tools-us-east-0",
+            "proxy",
+            "cognitiveclass",
+            "ai"
+          ],
+          "path": [
+            "friends",
+            "don.qcastillo@yahoo.com"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Logging as a user",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"username\": \"Don\",\n    \"password\": \"test\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://donqcastillo-5000.theianext-1-labs-prod-misc-tools-us-east-0.proxy.cognitiveclass.ai/login",
+          "protocol": "https",
+          "host": [
+            "donqcastillo-5000",
+            "theianext-1-labs-prod-misc-tools-us-east-0",
+            "proxy",
+            "cognitiveclass",
+            "ai"
+          ],
+          "path": [
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Register",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"username\": \"Don\",\n    \"password\": \"test\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://donqcastillo-5000.theianext-1-labs-prod-misc-tools-us-east-0.proxy.cognitiveclass.ai/register",
+          "protocol": "https",
+          "host": [
+            "donqcastillo-5000",
+            "theianext-1-labs-prod-misc-tools-us-east-0",
+            "proxy",
+            "cognitiveclass",
+            "ai"
+          ],
+          "path": [
+            "register"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Delete a friend",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"user\":{\n        \"name\":\"abc\",\n        \"id\":1\n    }\n} \n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://donqcastillo-5000.theianext-1-labs-prod-misc-tools-us-east-0.proxy.cognitiveclass.ai/friends/don.qcastillo@yahoo.com",
+          "protocol": "https",
+          "host": [
+            "donqcastillo-5000",
+            "theianext-1-labs-prod-misc-tools-us-east-0",
+            "proxy",
+            "cognitiveclass",
+            "ai"
+          ],
+          "path": [
+            "friends",
+            "don.qcastillo@yahoo.com"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
